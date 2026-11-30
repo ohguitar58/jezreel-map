@@ -152,6 +152,13 @@
             }
             out += ppBullets(g('desc_ko')) + ppBullets(g('desc_en'));
             out += '<div class="pp-ref">' + g('ref_ko') + ' / ' + g('ref_en') + '</div>';
+            var gmN = g('name_en'), gmU = '';
+            if (g('type') === 'site' && g('status') === 'confirmed') {
+                if (gmN.indexOf('Tel Jezreel') >= 0) { gmU = 'https://www.google.com/maps?ftid=0x151c57533b1806f1:0xd9819f8bb6263288'; }
+                else if (gmN.indexOf('Megiddo') === 0) { gmU = 'https://www.google.com/maps?cid=4594287692657431710'; }
+                else if (gmN.indexOf('Samaria') === 0) { gmU = 'https://www.google.com/maps?ftid=0x151ce0f650425697:0x3a3a4b1cfef4c5b0'; }
+            }
+            if (gmU) { out += '<div class="pp-ref"><a href="' + gmU + '" target="_blank" rel="noopener">구글 지도에서 사진 보기 / Photos on Google Maps</a></div>'; }
             if (g('name2_ko') || g('image2')) {
                 out += '<hr class="pp-sep" />' +
                        '<div class="pp-ko">' + g('name2_ko') + '</div><div class="pp-en">' + g('name2_en') + '</div>';
