@@ -169,6 +169,19 @@
                 out += ppBullets(g('desc2_ko')) + ppBullets(g('desc2_en'));
                 out += '<div class="pp-ref">' + g('ref2_ko') + ' / ' + g('ref2_en') + '</div>';
             }
+            if (gmN.indexOf('Megiddo') === 0) {
+                out += '<hr class="pp-sep" />' +
+                       '<div class="pp-ko">아하시야는 왜 므깃도로 갔을까?</div><div class="pp-en">Why did Ahaziah go to Megiddo?</div>' +
+                       '<ul class="desc"><li>성경 본문은 그 이유를 직접 말하지 않습니다.</li><li>캠브리지 주석(Cambridge Bible for Schools and Colleges)의 해석으로는, 므깃도로 도망했다는 열왕기하의 기록이 사마리아로 도망했다는 역대기하의 기록보다 더 정확할 가능성이 높고, 당시 므깃도는 아직 예후에게 충성을 바치지 않은 도시였습니다.</li></ul>' +
+                       '<ul class="desc"><li>The biblical text itself gives no reason.</li><li>In the reading of the Cambridge Bible for Schools and Colleges commentary, the Kings account (flight to Megiddo) is more probably correct than the Chronicles account (flight to Samaria), and Megiddo had not yet transferred its allegiance to Jehu.</li></ul>' +
+                       '<div class="pp-ref"><a href="https://www.bibliaplus.org/en/commentaries/254/cambridge-bible-for-schools-and-colleges/2-chronicles/22/9" target="_blank" rel="noopener">캠브리지 주석 원문 (대하 22:9) / Cambridge Bible commentary on 2 Chr 22:9</a></div>';
+            }
+            if (gmN.indexOf('Ascent of Gur') === 0) {
+                out += '<hr class="pp-sep" />' +
+                       '<div class="pp-ko">아하시야는 어디로 가려고 했을까?</div><div class="pp-en">Where was Ahaziah heading?</div>' +
+                       '<ul class="desc"><li>왕하 9:27은 아하시야가 벧학간(정원의 집) 길로 도망하다가 이블람 근처인 이곳 구르 비탈에서 맞았고, 므깃도로 도망쳐 그곳에서 죽었다고만 기록합니다.</li><li>해석: 성경은 그의 목적지를 밝히지 않습니다. 남쪽 유다(예루살렘)를 향하던 길이었다고 읽는 것은 자연스러운 해석이지만, 본문에 직접 나온 내용은 아닙니다.</li></ul>' +
+                       '<ul class="desc"><li>2 Kings 9:27 says only that Ahaziah fled by the Beth-haggan (garden house) road, was struck here at the ascent of Gur near Ibleam, then fled on to Megiddo and died there.</li><li>Interpretation: the text does not name his destination. Reading his flight as heading south toward Judah/Jerusalem is natural, but it is an inference not stated in the text.</li></ul>';
+            }
             return out + '</td></tr>';
         }
         /* Merged legend + layer toggles: one list, symbol and checkbox on the same row.
