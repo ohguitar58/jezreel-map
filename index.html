@@ -161,7 +161,11 @@
                 else if (gmN.indexOf('Megiddo') === 0) { gmU = 'https://www.google.com/maps?cid=4594287692657431710'; }
                 else if (gmN.indexOf('Samaria') === 0) { gmU = 'https://www.google.com/maps?ftid=0x151ce0f650425697:0x3a3a4b1cfef4c5b0'; }
             }
-            if (gmU) { out += '<div class="pp-ref"><a href="' + gmU + '" target="_blank" rel="noopener">구글 지도에서 사진 보기 / Photos on Google Maps</a></div>'; }
+            var gmFramed = true; try { gmFramed = window.self !== window.top; } catch (e) { gmFramed = true; }
+            if (gmU) {
+                if (gmFramed) { out += '<div class="pp-ref">전체 화면(우측 상단 새 탭 아이콘)에서 열면 구글 지도 사진을 볼 수 있습니다.<br>Open the map in a new tab (top-right icon) to see photos on Google Maps.</div>'; }
+                else { out += '<div class="pp-ref"><a href="' + gmU + '" target="_blank" rel="noopener">구글 지도에서 사진 보기 / Photos on Google Maps</a></div>'; }
+            }
             if (g('name2_ko') || g('image2')) {
                 out += '<hr class="pp-sep" />' +
                        '<div class="pp-ko">' + g('name2_ko') + '</div><div class="pp-en">' + g('name2_en') + '</div>';
