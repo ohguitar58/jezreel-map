@@ -59,6 +59,7 @@
         #popup-content ul.desc { list-style-type: disc; padding-left: 1.2em; margin: 4px 0; }
         #popup-content ul.desc li { margin-bottom: 0.3em; }
         #popup-content .pp-ref { font-size: 19px; color: #555; margin-top: 4px; }
+        #popup-content a.pp-fullscreen { display: inline-block; margin-top: 6px; padding: 10px 16px; font-size: 17px; color: #fff; background: #28468c; border: 1px solid #28468c; border-radius: 6px; text-decoration: none; }
         #popup-content img.pp-img { display: block; width: auto; max-width: 100% !important; height: auto; max-height: 56vh !important; border-radius: 6px; margin: 6px auto 2px; }
         #popup-content .pp-imgrow { display: flex; gap: 6px; margin: 6px 0 2px; align-items: stretch; }
         #popup-content .pp-imgrow img.pp-img { flex: 1 1 0; width: 0; min-width: 0; height: 300px; max-height: 300px !important; max-width: none !important; object-fit: cover; object-position: center 18%; margin: 0; }
@@ -163,7 +164,7 @@
             }
             var gmFramed = true; try { gmFramed = window.self !== window.top; } catch (e) { gmFramed = true; }
             if (gmU) {
-                if (gmFramed) { out += '<div class="pp-ref">전체 화면(우측 상단 새 탭 아이콘)에서 열면 구글 지도 사진을 볼 수 있습니다.<br>Open the map in a new tab (top-right icon) to see photos on Google Maps.</div>'; }
+                if (gmFramed) { out += '<div class="pp-ref">전체 화면에서 열면 구글 지도 사진을 볼 수 있습니다.<br>Open the map in a new tab to see photos on Google Maps.</div><a class="pp-fullscreen" href="https://ohguitar58.github.io/jezreel-map/" target="_blank" rel="noopener">전체 화면으로 열기 / Open full screen</a>'; }
                 else { out += '<div class="pp-ref"><a href="' + gmU + '" target="_blank" rel="noopener">구글 지도에서 사진 보기 / Photos on Google Maps</a></div>'; }
             }
             if (g('name2_ko') || g('image2')) {
